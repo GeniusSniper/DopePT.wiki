@@ -1,3 +1,6 @@
+//what is the user gainning for this, for the user experience 
+//what user can do
+
 1. ### Hosting on Heroku (0.5 day)
 
 * start a server on live
