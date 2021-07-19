@@ -1,40 +1,38 @@
-//what is the user gainning for this, for the user experience 
-//what user can do
-
 1. ### Hosting on Heroku (0.5 day)
 
 * start a server on live
 
 2. ### User Auth (1 day)
 
-* finishing user auth for backend and frontend + styling
+* Ability for user to make an account and login/logout
+* Logged in users will be able to view their scheduled appointments, assigned exercises, index of all exercises, and communicate with their clinician
 
 3. ### exercises index and show page (1 day)
 
-* showing all exercises with the index page 
+* users will see an index page showing all exercises 
 
-* showing each exercise detail on the show page
+* Clicking on an exercise will take the user to the show page, showing exercise details
 
-* styling for exercises page
+* Exercise show pages will have a description, pictures, and videos of how to perform the exercise as well as prescribed volume/frequency
 
-4. ### doctor calendar page
+4. ### clinician calendar page
 
-* showing available time for the doctor
+* Users will be able to see available appointment slots for their clinician
 
-* making appointments with the doctor
+* Users will be able to make appointments in open slots of the calendar with their clinician
 
-* styling for the calendar page
+* Calendar will have a by month styling, where clicking on a day will show an hourly availability list for their clinician
 
-5. ### doctor assignment 
+5. ### Clinician assignment 
 
-* doctor able to assign exercises for the patient 
+* Clinician will be able to assign exercises to their patients along with any notes
 
-* patient could mark complete for exercises
+* Patient can mark daily complete status for their exercises to keep track, like a to-do list
 
-* styling for assignment page
+* Assignment page will be similar to index, but just with the patients selected exercises from their clinician 
 
 ## Bonus
 
 ### chatting feature
 
-* be able to speak with a live doctor
+* Patient will be able to send their clinician messages via the application to be able to directly communicate with them
