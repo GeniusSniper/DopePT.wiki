@@ -1,3 +1,5 @@
+//need to break down more 
+
 Group members: Tyler Bernstein, Ti Wei
 
 ### July 19
