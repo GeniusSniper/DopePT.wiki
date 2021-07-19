@@ -1,3 +1,5 @@
+storge: AWS
+
 Backend: Node, Express, MongoDB
 
 We are using NoSQL database MongoDB
